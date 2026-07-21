@@ -1,94 +1,158 @@
+<div align="center">
+
+<img src="assets/banner.png" width="100%" alt="HackerRank Solutions Banner"/>
+
 # 🚀 HackerRank Solutions
 
-> A curated collection of my accepted HackerRank solutions, automatically synced to GitHub after every successful submission.
+### *Mastering Python today. Building Strong DSA Foundations for Tomorrow.*
 
-[![Python](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-HackerRank-00EA64?logo=hackerrank&logoColor=white)](https://www.hackerrank.com/)
-[![Auto Sync](https://img.shields.io/badge/Auto%20Sync-Enabled-success)](#)
-[![Status](https://img.shields.io/badge/Status-Actively%20Maintained-blue)](#)
+<p align="center">
 
----
+<img src="https://img.shields.io/badge/Platform-HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 
-## 📖 About
+<img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
-This repository contains my accepted **HackerRank** solutions, with every successful submission automatically synchronized to GitHub.
+<img src="https://img.shields.io/badge/Focus-DSA-orange?style=for-the-badge"/>
 
-I'm currently solving the **Python** track to strengthen my fundamentals in:
+<img src="https://img.shields.io/badge/Status-Actively%20Maintained-success?style=for-the-badge"/>
 
-- Python Programming
-- Problem Solving
-- Data Structures
-- Algorithms
-- Clean & Readable Code
-- Interview Preparation
+<img src="https://img.shields.io/badge/AutoSync-Enabled-blue?style=for-the-badge"/>
 
-As I progress, this repository will expand to include solutions from additional HackerRank domains such as Algorithms, SQL, and Data Structures.
+</p>
 
 ---
 
-## 🎯 Current Focus
+> **A continuously growing collection of accepted HackerRank solutions automatically synchronized to GitHub.**
 
-- ✅ HackerRank Python
-- ⏳ Problem Solving
-- ⏳ Data Structures
-- ⏳ SQL
+This repository documents my journey of mastering **Python**, strengthening **Data Structures & Algorithms**, and preparing for **Software Engineering** and **AI Engineering** interviews.
+
+Every accepted solution is automatically pushed from HackerRank, creating a transparent and consistent record of my coding practice.
 
 ---
 
-## 📂 Repository Structure
+# 🎯 Current Roadmap
+
+```text
+██████████████░░░░░░░░░░░░░░
+
+✅ Python
+
+⬜ Problem Solving
+
+⬜ Data Structures
+
+⬜ Algorithms
+
+⬜ SQL
+
+⬜ C++
+
+⬜ Java
+```
+
+---
+
+# 📚 Learning Path
 
 ```
-hackerrank-solutions/
+Python Fundamentals
+        │
+        ▼
+Object-Oriented Programming
+        │
+        ▼
+Problem Solving
+        │
+        ▼
+Data Structures
+        │
+        ▼
+Algorithms
+        │
+        ▼
+Competitive Programming
+        │
+        ▼
+Interview Preparation
+```
+
+---
+
+# 📂 Repository Structure
+
+```
+hackerrank-solutions
 │
-├── Python/
-│   ├── Introduction/
-│   ├── Basic Data Types/
-│   ├── Strings/
-│   ├── Lists/
-│   ├── Sets/
-│   ├── Dictionaries/
-│   ├── Collections/
-│   ├── Itertools/
-│   ├── Regex/
+├── Python
+│   ├── Introduction
+│   ├── Basic Data Types
+│   ├── Strings
+│   ├── Lists
+│   ├── Sets
+│   ├── Dictionaries
+│   ├── Collections
+│   ├── Itertools
+│   ├── Regex
+│   ├── Errors and Exceptions
 │   └── ...
+│
+├── Data Structures
+│
+├── Algorithms
+│
+├── SQL
+│
+├── C++
 │
 └── README.md
 ```
 
 ---
 
-## ✨ Highlights
+# ✨ Repository Highlights
 
-- 🚀 Automatically synced after every accepted HackerRank submission
+- 🚀 Automatically synced from HackerRank
 - 🐍 Python-first learning repository
-- 📚 Well-organized folder structure
-- 💡 Clean, readable, and beginner-friendly solutions
-- 🔄 Continuously updated
+- 📈 Continuous daily updates
+- 📚 Clean, readable, and beginner-friendly code
+- 💡 Optimized solutions whenever possible
+- 🧠 Strong focus on problem-solving and algorithmic thinking
+- 🎯 Built as part of my Software Engineering & AI Engineering interview preparation
 
 ---
 
-## 🎯 Goals
+# 🎯 Goals
 
-- Complete the HackerRank Python Track
-- Earn ⭐⭐⭐⭐⭐ in Python
-- Complete Algorithms Track
-- Complete SQL Track
-- Build strong interview-ready problem-solving skills
-
----
-
-## 🤝 Contributions
-
-This repository is primarily a personal learning archive, but suggestions for cleaner or more efficient solutions are always welcome.
+- ✅ Complete HackerRank Python
+- ⭐ Earn 5⭐ Python Badge
+- ✅ Complete Data Structures Track
+- ✅ Complete Algorithms Track
+- ✅ Complete SQL Track
+- 🚀 Solve 500+ Coding Problems
+- 💼 Become Interview Ready
 
 ---
 
-## 📌 Connect With Me
+# 📈 Why this Repository?
 
-- GitHub: **github.com/Vishwasgithu**
-- HackerRank: *(Add your HackerRank profile link here)*
-- LinkedIn: *(Add your LinkedIn profile link here)*
+Instead of simply storing solutions, this repository serves as a **public engineering journal** documenting my growth in programming, algorithmic thinking, and coding interview preparation.
+
+Each accepted solution reflects consistent practice and continuous improvement in writing clean, efficient, and maintainable code.
 
 ---
 
-⭐ If you find this repository useful, consider giving it a star!
+# 🤝 Contributions
+
+Suggestions for cleaner, faster, or more Pythonic solutions are always welcome.
+
+Feel free to open an Issue or Pull Request.
+
+---
+
+<div align="center">
+
+### ⭐ If you find this repository useful, consider giving it a Star!
+
+Made with ❤️ by **Vishwas Choudhary**
+
+</div>
